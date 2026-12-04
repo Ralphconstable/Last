@@ -1,70 +1,14 @@
 <!DOCTYPE html>
+
 <html>
-<meta charset="UTF-8">
-<title>W3.CSS Template</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="stylesheet" href="styles/style.css">
-<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-<script src="UI.js"></script>
-<script src="main.js"></script>
-<script src="webglCanvas.js"></script>
-<script src="camera.js"></script>
-<script src="math.js"></script>
-<script src="transform.js"></script>
- <script src="models.js"></script>
-<script src="primatives.js"></script>
-<script src="buffers.js"></script>
-<script src="shader.js"></script>
- <script src="raycast.js"></script>   
-    
-<body class="w3-content" style="max-width:1500px;touch-action: none" onload="main()">
-
-<!-- Navbar (Sits on top) -->
-<div id='navbar' class="w3-flex w3-top w3-white w3-wide w3-padding w3-card">
-  <a href="#home" class="w3-button">
-    <b>BR</b> Architects
-  </a>
-  <nav class="w3-flex w3-hide-small" style="margin-left:auto">
-    <a href="#variables" onclick="showVariables('mytab')" class="w3-bar-item w3-button">Variables</a></a>
-    <a href="#projects" class="w3-button">Projects</a>
-    <a href="#contact" class="w3-button">Contact</a>
-  </nav>
-</div>
-<div id='sep' style="margin-bottom:5px;;background:pink"></div>
-<div id='glDiv' style="height:100vh;width:100%;"></div>
-<div id='content' style="height:250vh;width:100%"></div>
- <!-- Projects -->
- <script id="vertex_shader" type="x-shader/x-vertex">#version 300 es
-		in vec4 a_position;	//Making it a vec4, the w component is used as color index from uColor
-		in vec3 a_norm;
-		in vec2 a_uv;
-
-		uniform mat4 uPMatrix;
-		uniform mat4 uMVMatrix;
-		uniform mat4 uCameraMatrix;
-		out lowp vec4 color;
-
-		void main(void){
-			gl_Position = uPMatrix * uCameraMatrix * uMVMatrix * vec4(a_position.xyz, 1.0); 
-		}
-	</script>
-
-	<script id="fragment_shader" type="x-shader/x-fragment">#version 300 es
-		precision mediump float;
-	//	in vec4 color;
-		out vec4 finalColor;
-		void main(void){			//Confusing that UV's coords are S,T but in all honestly it works just like X,/Mixing the color and textures with addition,Dif effect
-			finalColor = vec4(0.0,1.0,0.0,1.0); //Using mix func to fade between two pixel colors.
-		}
-		
-		
-	</script>
-	    
-	<footer class="w3-center w3-black w3-container">
-<p>Powered by <a href="https://www.w3schools.com/w3css/default.asp" title="W3.CSS" target="_blank" class="w3-hover-text-green">w3.css</a></p>
-</footer>
-    
-
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <link rel="stylesheet" href="styles/style.css"/>
+  <title>Hello, World!</title>
+</head>
+<body>
+  <h1>
+    Hello, World!
+  </h1>
 </body>
-  </html>
+</html>
